@@ -28,7 +28,7 @@ L1 · Ottimizzatore (il pianificatore). È un calcolo matematico che organizza l
 
 L0 · Safety Gate (il responsabile della sicurezza). È un insieme di regole fisse, senza alcuna IA, che conosce i limiti fisici degli impianti e quelli biologici delle piante: almeno 6 ore di buio, CO₂ sotto i 1500 ppm, acidità e salinità entro soglie precise. Ogni comando viene accettato, ridotto entro i limiti oppure bloccato. Il Safety Gate ha sempre l'ultima parola.
 
-Il database: la memoria della serra
+Il database: la memoria della serra.
 Il database descrive tutto ciò che il sistema deve sapere, in un unico archivio strutturato in otto sezioni:
 la struttura fisica della serra: superfici, ripiani e zone climatiche (per colture che possono differire;
 il catalogo delle colture, con le condizioni ideali di ciascuna (temperatura, umidità, luce, acidità e concentrazione dei nutrienti), i giorni necessari alla crescita, la resa attesa e la durata in frigorifero dopo la raccolta;
